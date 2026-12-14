@@ -136,6 +136,22 @@ footer { border-top: 4px solid #ed7727; }
   .services { grid-template-columns: 1fr; }
   section { padding: 22px 16px; margin: 18px auto; }
 }
+
+.contact-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13em;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #bcb4a8;
+  padding: 20px 0;
+}
+.contact-row p { margin: 0; }
+.contact-row .button { margin: 0; padding: 14px 10px; }
+.contact-row .help { grid-column: 1 / -1; }
+.button:hover { background: #ff994f; }
+@media (max-width: 44rem) {
+  .contact-row { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 
@@ -146,7 +162,8 @@ footer { border-top: 4px solid #ed7727; }
   <h1>ERIC'S GOT A TRUCK</h1>
   <p>Junk Removal • Small Moves • Hauling</p>
   <p>Need something moved? Eric's got you covered!</p>
-  <a class="button" href="tel:6047832136">Call Eric <span>604-783-2136</span></a>
+  <a class="button" href="tel:+16047832136">Call Eric <span>604-783-2136</span></a>
+  <p class="help" hidden>If no calling app opens, dial 604-783-2136 on your phone.</p>
 </header>
 
 <section>
@@ -215,28 +232,28 @@ footer { border-top: 4px solid #ed7727; }
 
 <section>
   <h2>Get In Touch With Eric</h2>
-  <p>Have a job in mind? Give Eric a call or send a message.</p>
-
-  <p>
-    <strong>Phone:</strong><br>
-    <a href="tel:6047832136">604-783-2136</a>
-  </p>
-
-  <p>
-    <strong>Email:</strong><br>
-    <a href="mailto:ericsgotatruck@gmail.com">
-      ericsgotatruck@gmail.com
-    </a>
-  </p>
-
-  <p>
-    <strong>Facebook:</strong><br>
-    Find Eric's Got a Truck on Facebook and send a direct message.
-  </p>
-
-  <a class="button" href="tel:6047832136">CALL NOW</a>
-  <a class="button" href="mailto:ericsgotatruck@gmail.com">EMAIL ERIC</a>
+  <div class="contact-row">
+    <p><strong>Phone</strong><br>604-783-2136</p>
+    <a class="button" href="tel:+16047832136">Call Eric</a>
+    <p class="help" hidden>If no calling app opens, dial 604-783-2136 on your phone.</p>
+  </div>
+  <div class="contact-row">
+    <p><strong>Email</strong><br>ericsgotatruck@gmail.com</p>
+    <a class="button" href="mailto:ericsgotatruck@gmail.com">Email Eric</a>
+    <p class="help" hidden>If no email app opens, copy ericsgotatruck@gmail.com into the “To” field of a new email.</p>
+  </div>
+  <div class="contact-row">
+    <p><strong>Facebook</strong><br>Message Eric’s Got a Truck on Facebook.</p>
+    <a class="button" href="https://www.facebook.com/erichasatruck">Visit Facebook</a>
+  </div>
 </section>
+<script>
+  document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach(link => {
+    link.addEventListener('click', () => {
+      link.nextElementSibling.hidden = false;
+    });
+  });
+</script>
 
 <footer>
   <h3>ERIC'S GOT A TRUCK</h3>
