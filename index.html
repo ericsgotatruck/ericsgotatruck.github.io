@@ -11,6 +11,8 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  font-size: 1.25rem;
+  overflow-wrap: anywhere;
   color: #000000;
   background: #e7e2da;
   line-height: 1.6;
@@ -27,15 +29,24 @@ header h1 {
   font-weight: 900;
 }
 header p {
-  font-size: 1.2rem;
+  font-size: 1.375rem;
   margin: 10px 0 22px;
 }
-a { color: #a94000; }
+a { color: #8c3200; font-weight: bold; text-underline-offset: .18em; }
+a:focus-visible { outline: 4px solid currentColor; outline-offset: 3px; box-shadow: 0 0 0 7px white; }
+.payments ul { padding-left: 1.4em; margin-top: .5em; }
+.payments li { font-weight: bold; padding: .15em 0; }
+.payments li::marker { color: #8c3200; }
+.payments h2 { margin-bottom: .35em; }
 .button {
   display: inline-block;
-  background: #d65a00;
+  background: #ed7727;
   color: #000000;
-  padding: 13px 25px;
+  padding: 14px 24px;
+  font-size: 1.375rem;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 100%;
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
@@ -50,7 +61,8 @@ section {
 }
 h2 {
   color: #000000;
-  font-size: 1.8rem;
+  font-size: 2rem;
+  line-height: 1.25;
   margin-top: 0;
 }
 .services {
@@ -76,22 +88,22 @@ h2 {
   color: white;
   text-align: center;
 }
-.truck h2 { color: #d65a00; }
+.truck h2 { color: #ed7727; }
 footer {
   background: #000000;
   color: white;
   text-align: center;
   padding: 30px 15px;
 }
-footer a { color: #d65a00; }
+footer a { color: #ed7727; }
 
-header { border-bottom: 5px solid #d65a00; padding: 42px 16px; }
+header { border-bottom: 5px solid #ed7727; padding: 42px 16px; }
 header .canadian {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 9px;
-  font-size: clamp(.88rem, 2.6vw, 1.05rem);
+  font-size: clamp(1.125rem, 2.6vw, 1.25rem);
   font-weight: bold;
   margin: 0 0 12px;
 }
@@ -99,7 +111,7 @@ header .canadian {
 header h1 { line-height: 1.12; }
 section { width: min(950px, 94%); }
 section > :last-child:not(.button) { margin-bottom: 0; }
-section:not(.offerings):not(.truck) { border-left: 5px solid #d65a00; }
+section:not(.offerings):not(.truck) { border-left: 5px solid #ed7727; }
 .offerings { background: #181818; color: white; }
 .offerings h2 { color: white; }
 .service {
@@ -110,12 +122,17 @@ section:not(.offerings):not(.truck) { border-left: 5px solid #d65a00; }
   padding: 0;
 }
 .service img { order: -1; border-radius: 0; }
-.service h3 { color: #ff883d; margin: 16px 18px 4px; font-size: 1.25rem; }
+.service h3 { color: #ff883d; margin: 16px 18px 4px; font-size: 1.5rem; }
 .service p { margin: 0 18px 20px; }
 .truck h2 { margin-bottom: 8px; }
 .truck h3 { margin-top: 0; }
-footer { border-top: 4px solid #d65a00; }
-@media (max-width: 800px) {
+footer { border-top: 4px solid #ed7727; }
+@media (max-width: 36rem) {
+  .button { display: block; padding: 16px 8px; margin: 16px 0; }
+  header .button span { display: block; }
+  h2 { font-size: 1.75rem; }
+}
+@media (max-width: 54rem) {
   .services { grid-template-columns: 1fr; }
   section { padding: 22px 16px; margin: 18px auto; }
 }
@@ -129,7 +146,7 @@ footer { border-top: 4px solid #d65a00; }
   <h1>ERIC'S GOT A TRUCK</h1>
   <p>Junk Removal • Small Moves • Hauling</p>
   <p>Need something moved? Eric's got you covered!</p>
-  <a class="button" href="tel:6047832136">CALL ERIC: 604-783-2136</a>
+  <a class="button" href="tel:6047832136">Call Eric <span>604-783-2136</span></a>
 </header>
 
 <section>
@@ -183,6 +200,16 @@ footer { border-top: 4px solid #d65a00; }
     Plenty of room for your moving and hauling needs,
     with a convenient loading ramp.
   </p>
+</section>
+
+<section class="payments">
+  <h2>Payment Options</h2>
+  <p>We accept the following payment methods.</p>
+  <ul>
+    <li>Cash</li>
+    <li>Credit card</li>
+    <li>E-transfer</li>
+  </ul>
 </section>
 
 <section>
