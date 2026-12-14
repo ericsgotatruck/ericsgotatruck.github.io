@@ -152,12 +152,22 @@ footer { border-top: 4px solid #ed7727; }
 @media (max-width: 44rem) {
   .contact-row { grid-template-columns: minmax(0, 1fr); }
 }
+
+header {position:relative}
+.dash-mini {position:absolute;right:16px;top:12px;display:inline-flex;align-items:center;min-height:44px;color:#ff994b;border:2px solid #ed7727;border-radius:8px;font-size:1rem;padding:6px 14px;text-decoration:none}
+.dash-mini:hover {color:black;background:#ff994b}
+#arcade {display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:24px;background:#101522;color:white;padding:20px;border:0;text-align:center}
+#arcade img {display:block;width:100%;height:auto;border-radius:8px}
+#arcade p {margin:0 0 14px}
+#arcade .button {display:block;margin:0;font-size:clamp(1.25rem,2.8vw,1.65rem);padding:18px 10px}
+@media(max-width:800px){header{padding-top:12px}.dash-mini{position:static;display:flex;width:fit-content;margin:0 0 12px auto}#arcade{grid-template-columns:1fr;gap:14px}}
 </style>
 </head>
 
 <body>
 
 <header>
+  <a class="dash-mini" href="junkyard-dash.html" aria-label="Play Junkyard Dash">▶ Play Game</a>
   <p class="canadian"><svg aria-hidden="true" viewBox="0 0 64 64" width="27" height="27" fill="#ff4545"><path d="M32 1 26 13 20 10 23 29 14 19 12 24 2 22 6 34 2 36 18 48 16 53 31 51 30 63 34 63 33 51 48 53 46 48 62 36 58 34 62 22 52 24 50 19 41 29 44 10 38 13Z"/></svg>Proudly Canadian owned and operated</p>
   <h1>ERIC'S GOT A TRUCK</h1>
   <p>Junk Removal • Small Moves • Hauling</p>
@@ -254,6 +264,12 @@ footer { border-top: 4px solid #ed7727; }
     });
   });
 </script>
+
+<section id="arcade" aria-label="Junkyard Dash game">
+  <img src="junkyard-dash.jpg" loading="lazy" width="1200" height="628" alt="Eric’s Got a Truck Presents Junkyard Dash!">
+  <div><p>How much junk can you haul in 75 seconds? Play free on your phone or computer.</p>
+  <a class="button" href="junkyard-dash.html">▶ Play Junkyard Dash</a></div>
+</section>
 
 <footer>
   <h3>ERIC'S GOT A TRUCK</h3>
