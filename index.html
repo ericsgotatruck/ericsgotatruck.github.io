@@ -12,7 +12,7 @@ body {
   margin: 0;
   font-family: Arial, sans-serif;
   color: #000000;
-  background: #f5f5f5;
+  background: #e7e2da;
   line-height: 1.6;
 }
 header {
@@ -45,7 +45,7 @@ section {
   max-width: 950px;
   margin: 30px auto;
   padding: 30px 25px;
-  background: white;
+  background: #fffaf3;
   border-radius: 10px;
 }
 h2 {
@@ -59,11 +59,10 @@ h2 {
   gap: 18px;
 }
 .service {
-  background: #f5f5f5;
-  padding: 22px;
+
   border-radius: 8px;
 }
-.service h3 { color: #a94000; }
+
 .service img {
   display: block;
   width: 100%;
@@ -85,12 +84,48 @@ footer {
   padding: 30px 15px;
 }
 footer a { color: #d65a00; }
+
+header { border-bottom: 5px solid #d65a00; padding: 42px 16px; }
+header .canadian {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  font-size: clamp(.88rem, 2.6vw, 1.05rem);
+  font-weight: bold;
+  margin: 0 0 12px;
+}
+.canadian svg { flex-shrink: 0; }
+header h1 { line-height: 1.12; }
+section { width: min(950px, 94%); }
+section > :last-child:not(.button) { margin-bottom: 0; }
+section:not(.offerings):not(.truck) { border-left: 5px solid #d65a00; }
+.offerings { background: #181818; color: white; }
+.offerings h2 { color: white; }
+.service {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #282828;
+  padding: 0;
+}
+.service img { order: -1; border-radius: 0; }
+.service h3 { color: #ff883d; margin: 16px 18px 4px; font-size: 1.25rem; }
+.service p { margin: 0 18px 20px; }
+.truck h2 { margin-bottom: 8px; }
+.truck h3 { margin-top: 0; }
+footer { border-top: 4px solid #d65a00; }
+@media (max-width: 800px) {
+  .services { grid-template-columns: 1fr; }
+  section { padding: 22px 16px; margin: 18px auto; }
+}
 </style>
 </head>
 
 <body>
 
 <header>
+  <p class="canadian"><svg aria-hidden="true" viewBox="0 0 64 64" width="27" height="27" fill="#ff4545"><path d="M32 1 26 13 20 10 23 29 14 19 12 24 2 22 6 34 2 36 18 48 16 53 31 51 30 63 34 63 33 51 48 53 46 48 62 36 58 34 62 22 52 24 50 19 41 29 44 10 38 13Z"/></svg>Proudly Canadian owned and operated</p>
   <h1>ERIC'S GOT A TRUCK</h1>
   <p>Junk Removal • Small Moves • Hauling</p>
   <p>Need something moved? Eric's got you covered!</p>
@@ -106,7 +141,7 @@ footer a { color: #d65a00; }
   </p>
 </section>
 
-<section>
+<section class="offerings">
   <h2>What We Do</h2>
   <div class="services">
 
