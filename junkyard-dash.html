@@ -395,7 +395,7 @@ function end(){
  $('panel').className='finished';entered=false;
  $('entry').hidden=!(score>0&&(ranks.length<5||score>ranks[4].score));$('initials').value='';
  $('title').textContent=challenge&&score>challenge?'YOU BEAT IT!':record?'NEW BEST!':'TIME’S UP!';
- $('copy').innerHTML='<p><strong>'+score+' points</strong> • '+stops+' unloads'+(worth?' • '+worth+' left aboard':'')+'</p>'+(challenge?'<p id="challenge">Score to beat: '+challenge+'</p>':'')+'<p>Had fun removing virtual junk?<br>Let Eric handle the real stuff!</p>';
+ $('copy').innerHTML='<p><strong>'+score+' points</strong> • '+stops+(stops===1?' unload':' unloads')+(worth?' • '+worth+' left aboard':'')+'</p>'+(challenge?'<p id="challenge">Score to beat: '+challenge+'</p>':'')+'<p>Had fun removing virtual junk?<br>Let Eric handle the real stuff!</p>';
  shareUpdate();
  $('actions').hidden=false;$('panel').hidden=false;$('start').textContent='Play again';note('Eric’s Got a Truck • 604-783-2136');quiet();fx(record?'win':'end');hud()
 }
