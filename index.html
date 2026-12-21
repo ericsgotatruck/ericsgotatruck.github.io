@@ -25,6 +25,7 @@
   "name": "Eric's Got a Truck",
   "url": "https://ericsgotatruck.github.io/",
   "description": "Based in Langley City, BC. Junk removal, small moves and delivery across the Fraser Valley and Metro Vancouver. Call Eric at 604-783-2136.",
+  "priceRange": "CAD $80–$1,000 for junk removal; $80 special conditions apply",
   "telephone": "+1-604-783-2136",
   "email": "ericsgotatruck@gmail.com",
   "image": "https://ericsgotatruck.github.io/cube-truck-ramp.webp",
@@ -272,6 +273,23 @@ header {position:relative}
 @media(min-width:1200px){header .service-area{position:absolute;left:16px;top:12px}header{padding-left:265px;padding-right:265px;min-height:320px}}
 @media(max-width:1199px){header .service-area{max-width:720px;margin:0 auto 18px;text-align:center;border-left:0;border-bottom:1px solid #ed7727}}
 @media(min-width:801px) and (max-width:1199px){header{padding-top:65px}}
+
+.pricing {background:#181818;color:white;text-align:center}
+.pricing h2 {color:#ff994b}
+.price-grid,.steps {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.price-grid article {background:#282828;border-radius:8px;padding:16px 10px}
+.price-grid strong {display:block;color:#ff994b;font-size:clamp(2rem,4vw,3rem);line-height:1.2}
+.price-grid p {margin:8px 0 0}
+.pricing .terms {text-align:left;font-size:1.125rem}
+.review-strip {text-align:center}
+.review-strip .stars {color:#a54a00;font-size:2rem;letter-spacing:4px}
+.accepted {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding-left:1.4em}
+.steps article {background:#f1e7d9;border-radius:8px;padding:16px}
+.steps h3 {margin:0;color:#8c3200}
+.faq details {border-top:1px solid #bcb4a8;padding:16px 0}
+.faq summary {font-weight:bold;cursor:pointer}
+.faq details p {margin:10px 0 0}
+@media(max-width:44rem){.price-grid,.steps,.accepted{grid-template-columns:1fr}}
 </style>
 </head>
 
@@ -286,7 +304,27 @@ header {position:relative}
   <p>Need something moved? Eric's got you covered!</p>
   <a class="button" href="tel:+16047832136">Call Eric <span>604-783-2136</span></a>
   <p class="help" hidden>If no calling app opens, dial 604-783-2136 on your phone.</p>
+  <a class="button" href="sms:+16047832136">Text Eric for a Quote</a>
 </header>
+
+<section class="review-strip" aria-label="Google reviews">
+  <h2>See What Our Customers Say</h2>
+  <p>Find Eric's Got a Truck on Google and read our customer reviews.</p>
+  <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Eric%27s%20Got%20a%20Truck%20Langley%20BC">Find Us on Google</a>
+</section>
+
+<section class="pricing" id="pricing">
+  <h2>Affordable Junk Removal Pricing</h2>
+  <div class="price-grid">
+    <article><b>Starting at</b><strong>$80*</strong><p>Single large items or small piles</p></article>
+    <article><b>General minimum</b><strong>$120</strong><p>Standard junk removal</p></article>
+    <article><b>Full truck maximum</b><strong>$1,000</strong><p>16-foot cube truck</p></article>
+  </div>
+  <p class="terms">*The $80 minimum is available only in the Langley area for single large items or small piles accessible and manageable by one worker.</p>
+  <p>Call or text Eric with details and photos for a personalized quote.</p>
+  <a class="button" href="tel:+16047832136">Call Eric</a>
+  <a class="button" href="sms:+16047832136">Text Photos for a Quote</a>
+</section>
 
 <section>
   <h2>Welcome to Eric's Got a Truck!</h2>
@@ -331,6 +369,28 @@ header {position:relative}
   </div>
 </section>
 
+<section>
+  <h2>What We Can Haul Away</h2>
+  <p>Need to clear out unwanted items? Contact Eric about:</p>
+  <ul class="accepted"><li>Old furniture and couches</li><li>Mattresses and bed frames</li><li>Appliances</li><li>Electronics</li><li>Household junk</li><li>Boxes and clutter</li><li>Garage cleanouts</li><li>Downsizing and unwanted household items</li></ul>
+  <p>Not sure about an item or material? Ask Eric to confirm what we can take before booking.</p>
+</section>
+
+<section>
+  <h2>How It Works</h2>
+  <div class="steps">
+    <article><h3>1. Contact Eric</h3><p>Call, text, email or message us on Facebook. Photos are helpful.</p></article>
+    <article><h3>2. Get a Quote</h3><p>Tell us what needs moving or removing, your location and how accessible the items are.</p></article>
+    <article><h3>3. Schedule Your Pickup</h3><p>Arrange a time with Eric and leave the heavy lifting to us.</p></article>
+  </div>
+</section>
+
+<section>
+  <h2>Meet Eric — Your Local Truck Guy</h2>
+  <p>I'm Eric, the owner of Eric's Got a Truck. Based in Langley City, BC, we are a proudly Canadian owned and operated small business offering junk removal, small moves and delivery services. When you contact us, you deal directly with Eric.</p>
+  <p>Seniors and customers who are downsizing are welcome. Get in touch to discuss how we can help.</p>
+</section>
+
 <section class="truck">
   <h2>THE RIGHT TRUCK FOR THE JOB</h2>
   <h3>16-Foot Cube Truck With Ramp</h3>
@@ -355,6 +415,10 @@ header {position:relative}
 <section>
   <h2>Get In Touch With Eric</h2>
   <div class="contact-row">
+    <p><strong>Text Message</strong><br>604-783-2136<br>Send photos of your items for a quote.</p>
+    <a class="button" href="sms:+16047832136">Text Eric</a>
+  </div>
+  <div class="contact-row">
     <p><strong>Phone</strong><br>604-783-2136</p>
     <a class="button" href="tel:+16047832136">Call Eric</a>
     <p class="help" hidden>If no calling app opens, dial 604-783-2136 on your phone.</p>
@@ -369,10 +433,20 @@ header {position:relative}
     <a class="button" href="https://www.facebook.com/erichasatruck">Visit Facebook</a>
   </div>
 </section>
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+  <details><summary>How much does junk removal cost?</summary><p>Our general minimum is $120, up to a maximum of $1,000 for a full truck. The special $80 minimum is only for single large items or small piles accessible and manageable by one worker in the Langley area.</p></details>
+  <details><summary>What size truck do you use?</summary><p>A 16-foot cube truck equipped with a loading ramp.</p></details>
+  <details><summary>Do you offer small moves?</summary><p>Yes, we specialize in moves for apartments with two bedrooms or fewer.</p></details>
+  <details><summary>Can I send photos for a quote?</summary><p>Yes. Text Eric at 604-783-2136 with photos, your location and details about access.</p></details>
+  <details><summary>What payment methods do you accept?</summary><p>Cash, e-transfer and credit cards. Additional fees may apply to credit/debit payments.</p></details>
+  <details><summary>Where are you located?</summary><p>We are based in Langley City, BC, and serve Langley, Abbotsford, Maple Ridge, Chilliwack, Coquitlam, Surrey, Burnaby, Richmond, Vancouver and beyond.</p></details>
+  <details><summary>Do you help seniors who are downsizing?</summary><p>Yes, seniors are welcome. Contact Eric to discuss your junk removal, small move or delivery needs.</p></details>
+</section>
 <script>
   document.querySelectorAll('a[href^="tel:"], a[href^="mailto:"]').forEach(link => {
     link.addEventListener('click', () => {
-      link.nextElementSibling.hidden = false;
+      if (link.nextElementSibling?.classList.contains("help")) link.nextElementSibling.hidden = false;
     });
   });
 </script>
