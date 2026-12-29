@@ -284,7 +284,10 @@ header {position:relative}
 .pricing .terms {text-align:left;font-size:1.125rem}
 .review-strip {text-align:center}
 .review-strip .stars {color:#a54a00;font-size:2rem;letter-spacing:4px}
-.accepted {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;padding-left:1.4em}
+.accepted {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;padding:0;list-style:none}
+.accepted li {display:flex;align-items:center;gap:16px;font-weight:700;line-height:1.3;text-align:left}
+.haul-photo {display:block;flex:0 0 clamp(92px,11vw,118px);aspect-ratio:1;border-radius:10px;background-color:#383838;background-size:406% 304.5%;background-position:calc(.2451% + var(--x) * .995098) calc(.36675% + var(--y) * .992665)}
+@media(max-width:26rem){.accepted li{gap:12px;font-size:1.125rem}.haul-photo{flex-basis:28%}}
 .steps article {background:#f1e7d9;border-radius:8px;padding:16px}
 .steps h3 {margin:0;color:#8c3200}
 .faq details {border-top:1px solid #bcb4a8;padding:16px 0}
@@ -313,6 +316,7 @@ a:focus-visible{outline-color:#ffab70;box-shadow:0 0 0 7px #151515}
 body{padding-bottom:90px}
 @media(max-width:44rem){.quick-contact{left:0;right:0;bottom:0;border-radius:0;border-width:2px 0 0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}.quick-contact a{flex:1;min-height:52px;padding:10px 4px}body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}}
 </style>
+<link rel="stylesheet" href="haul-photos.css">
 </head>
 
 <body>
@@ -397,7 +401,20 @@ body{padding-bottom:90px}
 <section>
   <h2>What We Can Haul Away</h2>
   <p>Need to clear out unwanted items? Contact Eric about:</p>
-  <ul class="accepted"><li>Old furniture and couches</li><li>Mattresses and bed frames</li><li>Appliances</li><li>Electronics</li><li>Household junk</li><li>Boxes and clutter</li><li>Garage cleanouts</li><li>Downsizing and unwanted household items</li><li>Hot tubs</li><li>Sheds and greenhouses</li><li>Decks</li><li>Other wood and metal structures</li></ul>
+  <ul class="accepted" role="list">
+    <li><span class="haul-photo" aria-hidden="true" style="--x:0%;--y:0%"></span>Old furniture and couches</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:33.333333333333336%;--y:0%"></span>Mattresses and bed frames</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:66.66666666666667%;--y:0%"></span>Appliances</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:100%;--y:0%"></span>Electronics</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:0%;--y:50%"></span>Household junk</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:33.333333333333336%;--y:50%"></span>Boxes and clutter</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:66.66666666666667%;--y:50%"></span>Garage cleanouts</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:100%;--y:50%"></span>Downsizing and unwanted household items</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:0%;--y:100%"></span>Hot tubs</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:33.333333333333336%;--y:100%"></span>Sheds and greenhouses</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:66.66666666666667%;--y:100%"></span>Decks</li>
+    <li><span class="haul-photo" aria-hidden="true" style="--x:100%;--y:100%"></span>Other wood and metal structures</li>
+</ul>
   <h3>Light Demolition Services</h3>
   <p>Need something taken apart before we haul it away? Over the years, we’ve dismantled and removed sheds, greenhouses, hot tubs, decks and many other wood and metal structures.</p>
   <p>Not sure about an item or material? Ask Eric to confirm what we can take before booking.</p>
